@@ -8,4 +8,7 @@ https://coinmarketcap.com/currencies/kava/
 * After connecting the crypto wallet to the Kava web-platform user can freeze his assets and issue an equal amount of interanl currency, USDX, by means of which the user acquires a loan. 
 * After bringing back the equal amount of stable coins surplus stability commission the user is able to unlock his crypto assests and withdraw them to the wallet.
 * In addition to that, Kava supports stream interledger payments between Lightning, Ethereum and XRP.
+* Governance is one the crucial features of the network. By mutual consensus it can be voted what the comission might be for using KAVA blockchain.
 
+For validators:
+The complete list of validators can be found in Kava whitepaper
